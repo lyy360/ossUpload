@@ -54,8 +54,8 @@ OSS_BUCKET=your_bucket_name
 OSS_ENDPOINT=https://oss-cn-hangzhou.aliyuncs.com
 
 # AES 加密配置（需与前端保持一致）
-AES_KEY=34346F4844CB0ADBD7FCD39A15E7F7A0
-AES_IV=33306116D697171D
+AES_KEY=********
+AES_IV=************
 ```
 
 ### 3. 启动服务
